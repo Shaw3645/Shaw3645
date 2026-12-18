@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi everyone, I'm Shaw3645 🙌
 
-<!--
-**Shaw3645/Shaw3645** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · C#
 
-Here are some ideas to get you started:
+**What do you work with?**
+`JavaScript` · `Python & Flask` · `Python` · `SQL` · `R` · `TypeScript & Node.js` · `Swift & iOS`.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Which languages do you speak?**
+Learning Hungarian & Arabic.
+
+**What do you do outside of code?**
+Enjoys tennis and board games. Trying to keep the plants alive.
+
+**What are you working on right now?**
+Exploring web performance; Building a small CLI tool.
+
+**What do you do?**
+I'm a hobbyist developer. Turning coffee into commits. Based in Atlanta, US.
+
+---
+
+_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
